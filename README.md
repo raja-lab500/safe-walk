@@ -143,6 +143,8 @@ Run them with `./gradlew testDebugUnitTest`. The tests run on the JVM and do not
 
 ## Download
 
+Download the latest debug APK: [apk/safe-walk-v1.0.0-debug.apk](https://github.com/raja-lab500/safe-walk/raw/main/apk/safe-walk-v1.0.0-debug.apk). It is a debug build, so to sideload it, allow installs from unknown sources on your phone when Android asks.
+
 Debug build of version 1.0.0:
 
 - [Download the v1.0.0 debug APK from Google Drive](https://drive.google.com/file/d/1S-7vrIeYAe2SOikkE1WZlk4ghUcxmis5/view?usp=drivesdk) (for installing on an Android phone)
